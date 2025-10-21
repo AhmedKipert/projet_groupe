@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript</title>
+    <style>
+        #container {
+            width: 300px;
+            height: 300px;
+            background-color: blue;;
+            border-radius: 15px;
+            transition: 0.5s all;
+        }
+    </style>
+  </head>
+  <body>
+    <h1 id="hero-title">Introduction à JavaScript</h1>
+
+    <!-- container -->
+    <div id="container"></div>
+
+    <button id="afficher">afficher</button>
+    <button id="cacher">cacher</button>
+    <button id="changer-couleur">changer couleur</button>
+
+    <script rel="script" src="./script.js"></script>
+
+    <!-- Manipulation du DOM (Document Object Model) -->
+    <script>
+      const titre = document.getElementById("hero-title");
+      const afficher = document.getElementById("afficher");
+      const cacher = document.getElementById("cacher");
+      const changerCouleur = document.getElementById("changer-couleur");
+      const container = document.getElementById("container");
+
+    //   Changer la couleur du conteneur
+      changerCouleur.addEventListener("click", function() {
+        container.style.backgroundColor = "red";
+      });
+
+      function survol() {
+        container.style.backgroundColor = "gold";
+        container.style.border = "5px solid green";
+      }
+      function sortieSurvol() {
+        container.style.backgroundColor = "blue";
+        container.style.border = "none";
+      }
+
+      container.addEventListener("mouseover", survol);
+      container.addEventListener("mouseleave", sortieSurvol);
+
+    //   Cacher le conteneur
+      cacher.addEventListener("click", function() {
+        container.style.height = "0px";
+      })
+
+      afficher.addEventListener("click", function() {
+        // instruction
+        container.style.height = "300px";
+      });
+
+        
+      
+
+      //   Query Selector (Sélecteur CSS)
+      let mon_titre = document.querySelector(".hero-title");
+      let mon_bouton = document.querySelector("button");
+      
+    //   Les événements en js
+        
+    
+
+
+
+
+      // function multiplication(x, y) {
+      //     let resultat = (x*y) + nombre;
+      //     console.log("Le resultat de", x, "et", y, "est", resultat);
+      // }
+
+      // multiplication(5, 6);
+      // multiplication(96, 48)
+    </script>
+    <script>
+      // let nom = "mamadou"; //Instanciation d'une variable
+      // let prenom; // Declaration d'une variable
+
+      // const AGE = 14 ;
+
+      // // Modification des variables
+      // // nom = "Fatoumata"; // Type String
+
+      // const dateNaissance = 2025 // Type Number / Integer
+
+      // let taille = 1.5 // Type Float / Double
+      // let estMajeur = false; // Type Boolean
+
+      // let nom_complet = "Aïssatou Bah";
+      // let nomComplet5 = "Lamarana Barry";
+
+      // console.log(nomComplet5);  // Affichage de valeur de nos variables
+      // console.log(estMajeur);
+      // console.log(dateNaissance);
+
+      // nomComplet5 = "Fatou";
+      // console.log(nomComplet5);
+
+      // Opérateurs Arithmétiques
+      // let prenom = "Mary";
+      // let nom = "Camara" ;
+
+      // let etudiante = prenom + " " + nom; // Opérateur de concaténation
+      // console.log(etudiante);
+
+      // const x = 10;
+      // let y = 25;
+      // const somme = x + y; // Opérateur d'addition
+      // console.log("La somme de " + x + " et " + y + " est " + somme);
+
+      // let a = 5;
+      // let b = 8;
+
+      // // let resultat = a-b; // Opérateur de soustraction
+      // console.log("Le resultat est: ", a-b);
+
+      // let nombre1 = 4;
+      // let nombre2 = 6;
+      // let res = nombre1*nombre2; // Opérateur de multiplication
+
+      // console.log("La multiplication de " + nombre1 + " et " + nombre2 + " est " + res);
+
+      // let f = 12;
+      // let g = 7;
+      // let resultatDivision = f/g; // Opérateur de division
+      // console.log("La division de " + f + " et " + g + " donne: " + resultatDivision);
+
+      // // Les opérateurs logiques
+      // let nb1 = 14;
+      // let nb2 = 14;
+
+      // console.log("Resultat: " + (nb1 > nb2)); // Supériorité Stricte
+      // console.log("Resultat: " + (nb1 < nb2)); // Infériorité Stricte
+      // console.log("Resultat: ", nb1 >= nb2); // Supérieur ou égal
+      // console.log("Resultat: ", (nb1 <= nb2)); // Inférieur ou égal
+
+      // console.log("Resultat du AND (ET) Logique: ", !(12>5 && 25>32)) // (ET) logique : &&
+      // console.log("Resultat du OR (OU) Logique: ", (12>5 || 25>32)) // (OU) logique : || (pipe)
+
+      // console.log("Egalité: ", (15 !== 12));
+      // console.log("Egalité Stricte: ", 15==="15");
+
+      // // Conditions en js
+      // let age = 26;
+
+      // if(age>30) {
+      //     console.log("Vous êtes majeur !");
+      // } else {
+      //     console.log("Vous êtes mineur !");
+      // }
+
+      // prenom = "Biro";
+
+      // if(prenom == "Fatou") {
+      //     console.log("Bonjour Fatou !")
+      // } else if(prenom == "Mary") {
+      //     console.log("Bonjour Mary")
+      // } else if(prenom == "Aissatou") {
+      //     console.log("Bonjour Aissatou !")
+      // } else {
+      //     console.log("Bonjour Inconnue");
+      // }
+
+      // // LES BOUCLES EN JS
+
+      // // WHILE LOOP
+      // let count = 15;
+      // while(count < 100) {
+      //     console.log("Valeur de count: ", count);
+      //     count++;
+
+      //     if(count == 66) {
+      //         break;
+      //     }
+
+      // }
+
+      // let eleve = "Sow";
+      // do {
+      //     console.log("Un élève vient de se connecté");
+
+      //     if(eleve !== "Alpha") {
+      //         console.log("Vous n'êtes pas Alpha")
+      //     }
+      // } while(eleve == "Alpha");
+
+      // // FOR LOOP
+      // for(let i=0; i<100; i++) {
+      //     // instructions
+      //     if(i%2 == 0) {
+      //         console.log("Valeur de i: ", i);
+      //     }
+      // }
+
+      // Les fonctions
+      function bienvenue(prenom, nom, age) {
+        // instructions
+        console.log(
+          "Bienvenue sur notre site " +
+            prenom +
+            " " +
+            nom +
+            " vous avez " +
+            age +
+            " ans."
+        );
+      }
+
+      // bienvenue("Ahmed", "Kipertino", 75);
+
+      // console.log("Réutilisation de la fonction:");
+
+      // bienvenue("John", "Smith", 29);
+
+      //   let utilisateur = prompt("Quelle est votre nom ?");
+
+      //   alert("Bienvenue " + utilisateur);
+    </script>
+  </body>
+</html>
